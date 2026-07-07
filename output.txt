@@ -1,0 +1,82 @@
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.balaji:transaction-ledger >--------------------
+[INFO] Building transaction-ledger 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.2.5:run (default-cli) > test-compile @ transaction-ledger >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ transaction-ledger ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ transaction-ledger ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ transaction-ledger ---
+[INFO] skip non existing resourceDirectory C:\bala\proff\Project_All\Transaction_Ledger\transaction-ledger\transaction-ledger\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ transaction-ledger ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot:3.2.5:run (default-cli) < test-compile @ transaction-ledger <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.2.5:run (default-cli) @ transaction-ledger ---
+[INFO] Attaching agents: []
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.5)
+
+2026-07-07T15:02:12.887+05:30  INFO 22584 --- [transaction-ledger] [           main] c.b.t.TransactionLedgerApplication       : Starting TransactionLedgerApplication using Java 21.0.11 with PID 22584 (C:\bala\proff\Project_All\Transaction_Ledger\transaction-ledger\transaction-ledger\target\classes started by AYYAM in C:\bala\proff\Project_All\Transaction_Ledger\transaction-ledger\transaction-ledger)
+2026-07-07T15:02:12.890+05:30  INFO 22584 --- [transaction-ledger] [           main] c.b.t.TransactionLedgerApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-07-07T15:02:13.797+05:30  INFO 22584 --- [transaction-ledger] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-07T15:02:13.888+05:30  INFO 22584 --- [transaction-ledger] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 81 ms. Found 1 JPA repository interface.
+2026-07-07T15:02:14.635+05:30  INFO 22584 --- [transaction-ledger] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-07-07T15:02:14.654+05:30  INFO 22584 --- [transaction-ledger] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-07T15:02:14.654+05:30  INFO 22584 --- [transaction-ledger] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.20]
+2026-07-07T15:02:14.743+05:30  INFO 22584 --- [transaction-ledger] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-07T15:02:14.744+05:30  INFO 22584 --- [transaction-ledger] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1790 ms
+2026-07-07T15:02:14.786+05:30  INFO 22584 --- [transaction-ledger] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-07T15:02:15.050+05:30  INFO 22584 --- [transaction-ledger] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:ledgerdb user=SA
+2026-07-07T15:02:15.052+05:30  INFO 22584 --- [transaction-ledger] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-07T15:02:15.067+05:30  INFO 22584 --- [transaction-ledger] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:ledgerdb'
+2026-07-07T15:02:15.242+05:30  INFO 22584 --- [transaction-ledger] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-07T15:02:15.326+05:30  INFO 22584 --- [transaction-ledger] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.4.4.Final
+2026-07-07T15:02:15.380+05:30  INFO 22584 --- [transaction-ledger] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-07T15:02:15.731+05:30  INFO 22584 --- [transaction-ledger] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-07T15:02:17.116+05:30  INFO 22584 --- [transaction-ledger] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: 
+    create table transactions (
+        id bigint generated by default as identity,
+        account_id varchar(255) not null,
+        amount numeric(19,4) not null,
+        created_at timestamp(6) not null,
+        currency varchar(3) not null,
+        description varchar(255),
+        status varchar(255) not null check (status in ('PENDING','APPROVED','FLAGGED','REJECTED')),
+        type varchar(255) not null check (type in ('DEBIT','CREDIT')),
+        primary key (id)
+    )
+Hibernate: 
+    create index idx_account_id 
+       on transactions (account_id)
+Hibernate: 
+    create index idx_status 
+       on transactions (status)
+2026-07-07T15:02:17.206+05:30  INFO 22584 --- [transaction-ledger] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-07T15:02:17.687+05:30  WARN 22584 --- [transaction-ledger] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-07T15:02:18.153+05:30  INFO 22584 --- [transaction-ledger] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path ''
+2026-07-07T15:02:18.164+05:30  INFO 22584 --- [transaction-ledger] [           main] c.b.t.TransactionLedgerApplication       : Started TransactionLedgerApplication in 5.832 seconds (process running for 6.361)
+2026-07-07T15:04:56.198+05:30  INFO 22584 --- [transaction-ledger] [nio-8080-exec-5] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-07T15:04:56.198+05:30  INFO 22584 --- [transaction-ledger] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-07T15:04:56.200+05:30  INFO 22584 --- [transaction-ledger] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-07-07T15:19:35.699+05:30  WARN 22584 --- [transaction-ledger] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m50s436ms230µs500ns).
