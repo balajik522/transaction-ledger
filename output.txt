@@ -80,3 +80,10 @@ Hibernate:
 2026-07-07T15:04:56.198+05:30  INFO 22584 --- [transaction-ledger] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
 2026-07-07T15:04:56.200+05:30  INFO 22584 --- [transaction-ledger] [nio-8080-exec-5] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
 2026-07-07T15:19:35.699+05:30  WARN 22584 --- [transaction-ledger] [l-1 housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m50s436ms230µs500ns).
+Hibernate: 
+    insert 
+    into
+        transactions
+        (account_id, amount, created_at, currency, description, status, type, id) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, default)
